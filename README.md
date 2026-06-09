@@ -26,17 +26,6 @@
 
 ---
 
-## 📸 Capturas de pantalla
-
-| Dashboard principal | Análisis de riesgo |
-|---|---|
-| ![Dashboard](docs/screenshots/docpilot.png) | ![Análisis de riesgo](docs/screenshots/analisis%20riesgo.png) |
-
-### ✅ Plan de acción
-![Plan de acción](docs/screenshots/plan%20de%20accion.png)
-
----
-
 ## 🎯 ¿Qué es DocPilot AI?
 
 DocPilot AI es un sistema de inteligencia documental **listo para producción** que utiliza **LangGraph** para enrutar documentos empresariales a través de agentes de IA especializados. Extrae información estructurada, calcula una puntuación de riesgo (0–100), genera planes de acción, redacta emails de respuesta en español y produce un informe ejecutivo — todo desde una sola subida de PDF.
@@ -176,17 +165,13 @@ docker-compose up --build
 <div align="center">
 
 ### Panel Principal
-![Dashboard](docs/screenshot_dashboard_placeholder.png)
+![Dashboard](docs/screenshots/docpilot.png)
 
-### Análisis de Riesgo
-![Risk](docs/screenshot_risk_placeholder.png)
-
-### Plan de Acción
-![Tasks](docs/screenshot_tasks_placeholder.png)
+| Análisis de Riesgo | Plan de Acción |
+|---|---|
+| ![Análisis de riesgo](docs/screenshots/analisis%20riesgo.png) | ![Plan de acción](docs/screenshots/plan%20de%20accion.png) |
 
 </div>
-
-> *Reemplaza los marcadores con capturas reales tras ejecutar la aplicación*
 
 ---
 
