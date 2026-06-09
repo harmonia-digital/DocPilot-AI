@@ -3,6 +3,9 @@
 .env.local
 .env.*.local
 
+# Local database
+*.db
+
 # Python
 __pycache__/
 *.py[cod]
