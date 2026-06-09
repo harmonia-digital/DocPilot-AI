@@ -20,11 +20,20 @@
 
 ---
 
-![DocPilot AI Banner](docs/banner_placeholder.png)
-
-> *Reemplaza esta imagen con una captura de pantalla real tras el primer uso*
+![DocPilot AI – Dashboard](docs/screenshots/docpilot.png)
 
 </div>
+
+---
+
+## 📸 Capturas de pantalla
+
+| Dashboard principal | Análisis de riesgo |
+|---|---|
+| ![Dashboard](docs/screenshots/docpilot.png) | ![Análisis de riesgo](docs/screenshots/analisis%20riesgo.png) |
+
+### ✅ Plan de acción
+![Plan de acción](docs/screenshots/plan%20de%20accion.png)
 
 ---
 
